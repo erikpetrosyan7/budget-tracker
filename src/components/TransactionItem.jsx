@@ -10,9 +10,9 @@ function TransactionItem({ transaction }) {
 
 	let colorClass;
 	if (transaction.amount < 0) {
-		colorClass = 'expense-text';
+		colorClass = 'expenses';
 	} else {
-		colorClass = 'income-text';
+		colorClass = 'income';
 	}
 	return (
 		<li className='transaction-item'>

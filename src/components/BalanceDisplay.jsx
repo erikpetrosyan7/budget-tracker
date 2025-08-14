@@ -17,10 +17,8 @@ function BalanceDisplay() {
 	return (
 		<div>
 			<h2>Balance: ${balance}</h2>
-			<p className='income-text'>Income: +${income}</p>
-			<p className='expense-text'>
-				Expenses: -${Math.max(0, Math.abs(expense))}
-			</p>
+			<p className='income'>Income: +${income}</p>
+			<p className='expenses'>Expenses: -${Math.max(0, Math.abs(expense))}</p>
 		</div>
 	);
 }
